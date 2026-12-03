@@ -29,6 +29,8 @@ TabTheLick hört zu, während du einzelne Töne auf der Gitarre spielst, und sch
 - Export als Text-Tab, MusicXML (Guitar Pro, MuseScore), MIDI und PDF
 - Optional: Taktraster mit Notenwerten, Pausen und Taktstrichen
 
+Kostenlos laden: 5 Takes pro Monat sind frei. Optional: „Unbegrenzte Takes“ als Abo (1,99 €/Monat oder 14,99 €/Jahr, inklusive Pro) und TabTheLick Pro als Einmalkauf (3,99 €) für Taktraster, Export als MusicXML, MIDI und PDF und 8 statt 5 Gratis-Takes pro Monat.
+
 Kein Konto, kein Tracking. Das Mikrofon wird nur live auf dem Gerät ausgewertet; es wird kein Audio gespeichert oder übertragen.
 
 © 2026 Daniel Menzel
@@ -48,6 +50,8 @@ TabTheLick listens while you play single notes on your guitar and instantly writ
 - Multiple takes, saved automatically
 - Export as text tab, MusicXML (Guitar Pro, MuseScore), MIDI and PDF
 - Optional: rhythm grid with note values, rests and bar lines
+
+Free to download: 5 takes per month are free. Optional: Unlimited Takes subscription (includes Pro) and TabTheLick Pro one-time purchase (rhythm grid, MusicXML/MIDI/PDF export, 8 instead of 5 free takes per month).
 
 No account, no tracking. The microphone is analysed live on your device; no audio is stored or transmitted.
 

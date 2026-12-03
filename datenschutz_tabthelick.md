@@ -43,7 +43,11 @@ If you enjoy the app, I'd love a coffee ;-)
 
   Ihre Takes (erkannte Noten mit Griffpositionen, Name, Datum sowie Tonart und Box)
   und Ihre Einstellungen (z. B. Tonart, Mikrofon-Empfindlichkeit, Klang, Taktraster)
-  werden ausschließlich lokal auf Ihrem Gerät gespeichert. Sie enthalten kein Audio.
+  werden auf Ihrem Gerät gespeichert. Sie enthalten kein Audio. Ist iCloud auf Ihrem Gerät
+  aktiv, werden die Takes zusätzlich in Ihrem privaten iCloud-Speicher abgelegt, damit sie auf
+  all Ihren Geräten mit derselben Apple-ID erscheinen. Diese Daten liegen in Ihrem iCloud-Konto
+  bei Apple; der Entwickler hat darauf keinen Zugriff. Der Zählerstand der kostenlosen Takes
+  wird über Ihren iCloud-Schlüsselbund abgeglichen.
   Takes können Sie jederzeit in der App löschen; beim Löschen der App werden alle
   Inhalte entfernt.
 
@@ -51,6 +55,15 @@ If you enjoy the app, I'd love a coffee ;-)
 
   Tabs verlassen die App nur, wenn Sie sie selbst über das Teilen-Menü exportieren
   (z. B. als Text, MusicXML, MIDI oder PDF). Wohin die Datei geht, bestimmen Sie.
+
+  5a. In-App-Käufe
+
+  „Unbegrenzte Takes“ (Abo) und TabTheLick Pro (Einmalkauf) werden über den App Store von
+  Apple angeboten. Kauf, Zahlung, Verlängerung und Kündigung wickelt ausschließlich Apple ab; dafür gelten die
+  Datenschutzbestimmungen von Apple. Der Entwickler erhält dabei keine personenbezogenen
+  Daten. Die App fragt bei Apple nur ab, welche Käufe aktiv sind. Wie viele kostenlose Takes
+  im laufenden Monat verbraucht sind, speichert die App lokal auf dem Gerät (im
+  Schlüsselbund); diese Angabe wird nicht übertragen.
 
   6. Keine Weitergabe an Dritte
 
@@ -97,10 +110,15 @@ communicate with any server.
   The audio is analysed live on your device only – it is never recorded, stored or
   transmitted. Legal basis: Art. 6(1)(a) GDPR (consent); you can withdraw it at any time
   in the iOS settings.
-- **Stored locally:** your takes (detected notes with fret positions, name, date, key and
-  box) and your settings are stored on your device only. They contain no audio. You can
+- **Stored on your device:** your takes (detected notes with fret positions, name, date, key and
+  box) and your settings. They contain no audio. If iCloud is enabled, takes are also kept in your
+  private iCloud storage so they appear on all your devices; the developer has no access to it. You can
   delete takes in the app at any time; deleting the app removes everything.
 - **Export:** tabs leave the app only when you export them yourself via the share sheet.
+- **In-app purchases:** Unlimited Takes (subscription) and TabTheLick Pro (one-time purchase) are sold through Apple's App Store. Purchase,
+  payment, renewal and cancellation are handled by Apple under Apple's privacy policy; the developer
+  receives no personal data. The app only asks Apple which purchases are active. The number of
+  free takes used this month is stored locally on your device (keychain) and never transmitted.
 - **No third parties:** no analytics, advertising, tracking, accounts, cookies or servers.
 
 Contact: daniel@zebrazeh.de
